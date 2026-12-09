@@ -1,5 +1,7 @@
 # hook-store
 
+> **Archived on 2026-12-09.** This code moved into [llm-bridge-server](https://github.com/kayushkin/llm-bridge-server) on 2026-12-02 and lives at [`internal/agents/hooks`](https://github.com/kayushkin/llm-bridge-server/tree/main/internal/agents/hooks). Make changes there; this repository is read-only.
+
 SQLite registry for bridge-managed harness hooks in the [llm-bridge](https://github.com/kayushkin/llm-bridge) ecosystem.
 
 Each row is a hook handler (harness, event, matcher, shell command) bound to a scope (`global`, `instance`, or `session`). The llm-bridge server queries this store at session spawn to decide which hooks to wire into the harness's native hook mechanism — for Claude Code, hooks are synthesized into a settings JSON passed via `--settings`.
